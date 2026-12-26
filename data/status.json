@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:20:56Z",
+ "generated_at": "2026-12-26T11:01:17Z",
  "sources": [
   {
    "id": "coachingmanual",
@@ -9,7 +9,7 @@
    "fetched": 10,
    "kept": 3,
    "newest": "2026-12-21T12:41:51Z",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "checked_at": "2026-12-26T11:01:17Z"
   },
   {
    "id": "false9",
@@ -18,8 +18,8 @@
    "ok": true,
    "fetched": 10,
    "kept": 0,
-   "newest": "2026-12-25T12:17:55Z",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "newest": "2026-12-26T06:14:07Z",
+   "checked_at": "2026-12-26T11:01:17Z"
   },
   {
    "id": "goalazzo",
@@ -27,7 +27,7 @@
    "url": "https://goalazzo.substack.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "checked_at": "2026-12-26T11:01:17Z"
   },
   {
    "id": "mastermind",
@@ -37,7 +37,7 @@
    "fetched": 8,
    "kept": 7,
    "newest": "2026-12-18T17:28:35Z",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "checked_at": "2026-12-26T11:01:17Z"
   },
   {
    "id": "scouted",
@@ -47,7 +47,7 @@
    "fetched": 15,
    "kept": 2,
    "newest": "2026-12-22T17:17:00Z",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "checked_at": "2026-12-26T11:01:17Z"
   },
   {
    "id": "spielverlagerung",
@@ -57,7 +57,7 @@
    "fetched": 25,
    "kept": 2,
    "newest": "2026-12-18T14:02:28Z",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "checked_at": "2026-12-26T11:01:17Z"
   },
   {
    "id": "tfa-substack",
@@ -65,7 +65,7 @@
    "url": "https://totalfootballanalysis.substack.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "checked_at": "2026-12-26T11:01:17Z"
   },
   {
    "id": "tgg",
@@ -75,7 +75,7 @@
    "fetched": 10,
    "kept": 10,
    "newest": "2026-12-24T17:31:01Z",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "checked_at": "2026-12-26T11:01:17Z"
   },
   {
    "id": "theanalyst",
@@ -83,7 +83,7 @@
    "url": "https://theanalyst.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-25T21:20:56Z"
+   "checked_at": "2026-12-26T11:01:17Z"
   }
  ]
 }
