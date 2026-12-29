@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:38:17Z",
+ "generated_at": "2026-12-29T12:39:58Z",
  "sources": [
   {
    "id": "coachingmanual",
@@ -9,7 +9,7 @@
    "fetched": 10,
    "kept": 3,
    "newest": "2026-12-21T12:41:51Z",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "checked_at": "2026-12-29T12:39:58Z"
   },
   {
    "id": "false9",
@@ -17,9 +17,9 @@
    "url": "https://thefalse9.com/feed/",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
-   "newest": "2026-12-29T00:19:31Z",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "kept": 1,
+   "newest": "2026-12-29T09:13:42Z",
+   "checked_at": "2026-12-29T12:39:58Z"
   },
   {
    "id": "goalazzo",
@@ -27,7 +27,7 @@
    "url": "https://goalazzo.substack.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "checked_at": "2026-12-29T12:39:58Z"
   },
   {
    "id": "mastermind",
@@ -36,8 +36,8 @@
    "ok": true,
    "fetched": 8,
    "kept": 7,
-   "newest": "2026-12-18T17:28:35Z",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "newest": "2026-12-29T03:07:45Z",
+   "checked_at": "2026-12-29T12:39:58Z"
   },
   {
    "id": "scouted",
@@ -47,7 +47,7 @@
    "fetched": 15,
    "kept": 2,
    "newest": "2026-12-22T17:17:00Z",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "checked_at": "2026-12-29T12:39:58Z"
   },
   {
    "id": "spielverlagerung",
@@ -57,7 +57,7 @@
    "fetched": 25,
    "kept": 1,
    "newest": "2026-12-18T14:02:28Z",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "checked_at": "2026-12-29T12:39:58Z"
   },
   {
    "id": "tfa-substack",
@@ -65,7 +65,7 @@
    "url": "https://totalfootballanalysis.substack.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "checked_at": "2026-12-29T12:39:58Z"
   },
   {
    "id": "tgg",
@@ -74,8 +74,8 @@
    "ok": true,
    "fetched": 10,
    "kept": 10,
-   "newest": "2026-12-24T17:31:01Z",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "newest": "2026-12-29T09:28:01Z",
+   "checked_at": "2026-12-29T12:39:58Z"
   },
   {
    "id": "theanalyst",
@@ -83,7 +83,7 @@
    "url": "https://theanalyst.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-29T00:38:17Z"
+   "checked_at": "2026-12-29T12:39:58Z"
   }
  ]
 }
