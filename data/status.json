@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:15:10Z",
+ "generated_at": "2026-12-30T11:56:33Z",
  "sources": [
   {
    "id": "coachingmanual",
@@ -9,7 +9,7 @@
    "fetched": 10,
    "kept": 3,
    "newest": "2026-12-21T12:41:51Z",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "checked_at": "2026-12-30T11:56:33Z"
   },
   {
    "id": "false9",
@@ -17,9 +17,9 @@
    "url": "https://thefalse9.com/feed/",
    "ok": true,
    "fetched": 10,
-   "kept": 1,
-   "newest": "2026-12-29T21:14:50Z",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "kept": 0,
+   "newest": "2026-12-30T09:15:36Z",
+   "checked_at": "2026-12-30T11:56:33Z"
   },
   {
    "id": "goalazzo",
@@ -27,7 +27,7 @@
    "url": "https://goalazzo.substack.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "checked_at": "2026-12-30T11:56:33Z"
   },
   {
    "id": "mastermind",
@@ -37,7 +37,7 @@
    "fetched": 8,
    "kept": 7,
    "newest": "2026-12-29T03:07:45Z",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "checked_at": "2026-12-30T11:56:33Z"
   },
   {
    "id": "scouted",
@@ -47,7 +47,7 @@
    "fetched": 15,
    "kept": 2,
    "newest": "2026-12-22T17:17:00Z",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "checked_at": "2026-12-30T11:56:33Z"
   },
   {
    "id": "spielverlagerung",
@@ -57,7 +57,7 @@
    "fetched": 25,
    "kept": 1,
    "newest": "2026-12-18T14:02:28Z",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "checked_at": "2026-12-30T11:56:33Z"
   },
   {
    "id": "tfa-substack",
@@ -65,7 +65,7 @@
    "url": "https://totalfootballanalysis.substack.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "checked_at": "2026-12-30T11:56:33Z"
   },
   {
    "id": "tgg",
@@ -75,7 +75,7 @@
    "fetched": 10,
    "kept": 10,
    "newest": "2026-12-29T09:28:01Z",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "checked_at": "2026-12-30T11:56:33Z"
   },
   {
    "id": "theanalyst",
@@ -83,7 +83,7 @@
    "url": "https://theanalyst.com/feed",
    "ok": false,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "checked_at": "2026-12-29T22:15:10Z"
+   "checked_at": "2026-12-30T11:56:33Z"
   }
  ]
 }
